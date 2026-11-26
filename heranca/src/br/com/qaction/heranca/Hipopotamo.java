@@ -4,9 +4,7 @@ public class Hipopotamo extends Animal {
     // Atributos encapsulados:
     private int forcaMordida;
 
-    // Construtor:
-
-
+    // Construtor da subclasse:
     public Hipopotamo(String nome, int idade, String especie, int forcaMordida) {
         // Chamando o construtor da super classe:
         super(nome, idade, especie);

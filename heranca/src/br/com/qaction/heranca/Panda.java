@@ -5,7 +5,7 @@ public class Panda extends Animal {
     private String cor;
     private String corSecundaria;
 
-    // Construtor:
+    // Construtor da subclasse:
     public Panda(String nome, int idade, String especie, String cor, String corSecundaria) {
         // Chamando o construtor da super classe:
         super(nome, idade, especie);

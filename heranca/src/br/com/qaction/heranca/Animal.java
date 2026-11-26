@@ -6,7 +6,7 @@ public class Animal {
     private int idade;
     private String especie;
 
-    // Construtor canônico:
+    // Construtor canônico da superclasse:
     public Animal(String nome, int idade, String especie) {
         this.nome = nome;
         this.idade = idade;
