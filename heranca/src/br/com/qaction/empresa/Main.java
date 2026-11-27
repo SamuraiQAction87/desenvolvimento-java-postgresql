@@ -11,7 +11,7 @@ public class Main {
 
         // Output do financeiro do Fulano:
         System.out.println("=======================================");
-        System.out.println("Remuneração do Fulano: ");
+        System.out.println("Remuneração do Fulano (Técnico): ");
         // Metodo com retorno 'void' não poder estar contido em 'println':
         tecnico.imprimirRemuneracao();
         System.out.println("Bonus anual do Fulano: " + tecnico.calcularBonificacaoAnual());
