@@ -1,16 +1,17 @@
 package br.com.qaction.empresa;
 
 public class Tecnico extends Funcionario {
-    private String Especialidade;
+    private String especialidade;
 
 
     // Getters e Setters:
     public String getEspecialidade() {
-        return Especialidade;
+        return especialidade;
     }
 
     public void setEspecialidade(String especialidade) {
-        Especialidade = especialidade;
+
+        this.especialidade = especialidade;
     }
 
     /**
