@@ -13,7 +13,10 @@ public class GerenciaRH {
      *   Mesmo nome, mas com parâmetros diferentes.
      * */
     public void pagarBonificacaoAnual(Gerente gerente){
+        // Calculando a bonificação anual:
         double bonificacao = gerente.calcularBonificacaoAnual();
+        // Efetuando o pagamento, usando a variável 'bonificacao':
+        conexaoBancaria.enviarPagamento(gerente.getCpf(), bonificacao);
     }
 
     public void pagarBonificacaoAnual(Tecnico tecnico){
