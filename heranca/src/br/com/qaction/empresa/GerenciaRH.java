@@ -20,6 +20,10 @@ public class GerenciaRH {
     }
 
     public void pagarBonificacaoAnual(Tecnico tecnico){
+        // Calculando a bonificação anual:
+        double bonificacao = tecnico.calcularBonificacaoAnual();
+        // Efetuando o pagamento, usando a variável 'bonificacao':
+        conexaoBancaria.enviarPagamento(tecnico.getCpf(), bonificacao);
 
     }
 
