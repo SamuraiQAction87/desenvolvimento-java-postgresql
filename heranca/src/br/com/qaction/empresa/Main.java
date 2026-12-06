@@ -29,5 +29,14 @@ public class Main {
         // Metodo com retorno 'void' não poder estar contido em 'println':
         gerente.imprimirRemuneracao();
         System.out.println("Bonus anual do Gerente01: " + gerente.calcularBonificacaoAnual());
+
+        // Output do financeiro do tecnico:
+        System.out.println("=======================================");
+        System.out.println("Remuneração do técnico: ");
+        // Metodo com retorno 'void' não poder estar contido em 'println':
+        tecnico.imprimirRemuneracao();
+        System.out.println("Bonus anual do técnico: " + tecnico.calcularBonificacaoAnual());
+
+
     }
 }

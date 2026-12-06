@@ -26,5 +26,4 @@ public class GerenciaRH {
         conexaoBancaria.enviarPagamento(tecnico.getCpf(), bonificacao);
 
     }
-
 }
