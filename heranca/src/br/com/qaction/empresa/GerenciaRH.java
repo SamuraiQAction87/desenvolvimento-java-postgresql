@@ -2,7 +2,7 @@ package br.com.qaction.empresa;
 
 public class GerenciaRH {
     /** Atributo do tipo de referência 'ConexaoBancaria' que efetuará o pagamento:*/
-    private ConexaoBancaria conexaoBancaria;
+    private final ConexaoBancaria conexaoBancaria;
 
     // Construtor:
     public GerenciaRH(ConexaoBancaria conexaoBancaria) {
