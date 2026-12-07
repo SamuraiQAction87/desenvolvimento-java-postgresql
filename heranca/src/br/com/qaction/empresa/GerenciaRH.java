@@ -25,6 +25,7 @@ public class GerenciaRH {
         double bonificacao = funcionario.calcularBonificacaoAnual();
         // Efetuando o pagamento, usando a variável 'bonificacao':
         conexaoBancaria.enviarPagamento(funcionario.getCpf(), bonificacao);
+        enviarEmail();
     }
 
     private void enviarEmail() {
