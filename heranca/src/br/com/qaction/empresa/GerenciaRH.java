@@ -9,21 +9,25 @@ public class GerenciaRH {
         this.conexaoBancaria = conexaoBancaria;
     }
 
-    /** Sobrecarga de métodos:
-     *   Mesmo nome, mas com parâmetros diferentes.
-     * */
-    public void pagarBonificacaoAnual(Gerente gerente){
+    /**
+     * Calcula e envia o pagamento da bonificação anual aplicando polimorfismo.
+     * <p>
+     * O parâmetro do tipo {@link Funcionario} permite receber como argumento na chamada
+     * qualquer subclasse concreta (como {@code Gerente} ou {@code Tecnico}), executando
+     * em tempo de execução a regra específica de {@code calcularBonificacaoAnual()}
+     * do objeto real informado.
+     *
+     * @param funcionario referência de uma subclasse concreta de {@link Funcionario}
+     *                    passada como argumento para cálculo e pagamento da bonificação.
+     */
+    public void pagarBonificacaoAnual(Funcionario funcionario){
         // Calculando a bonificação anual:
-        double bonificacao = gerente.calcularBonificacaoAnual();
+        double bonificacao = funcionario.calcularBonificacaoAnual();
         // Efetuando o pagamento, usando a variável 'bonificacao':
-        conexaoBancaria.enviarPagamento(gerente.getCpf(), bonificacao);
+        conexaoBancaria.enviarPagamento(funcionario.getCpf(), bonificacao);
     }
 
-    public void pagarBonificacaoAnual(Tecnico tecnico){
-        // Calculando a bonificação anual:
-        double bonificacao = tecnico.calcularBonificacaoAnual();
-        // Efetuando o pagamento, usando a variável 'bonificacao':
-        conexaoBancaria.enviarPagamento(tecnico.getCpf(), bonificacao);
-
+    private void enviarEmail() {
+        System.out.println("Email enviado!");
     }
 }
