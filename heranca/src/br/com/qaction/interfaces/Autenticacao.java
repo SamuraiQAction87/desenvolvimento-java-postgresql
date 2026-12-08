@@ -1,9 +1,7 @@
 package br.com.qaction.interfaces;
 /**
- * A interface 'Autenticacao' é um molde parcial - para uma classe concreta 'Autenticador' - com os seguintes métodos:
- *  * getIdentificacao: permite identificar a pessoa que está se autenticando.
- *  * getSenha: para autenticar a pessoa identificada.
- *  * isUsaSenha: booleano que verifica se o tipo de autenticação pede senha.*/
+ * Interface que define o contrato de autenticação com as operações obrigatórias para identificar,
+ * autenticar e verificar a exigência de senha (getIdentificacao(), getSenha() e isUsaSenha()).*/
 public interface Autenticacao {
     String getIdentificacao();
     String getSenha();
